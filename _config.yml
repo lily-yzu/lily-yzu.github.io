@@ -6,9 +6,9 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Sicong Cao (曹思聪)"
-description              : "Focusing on the intersection of AI, SE and Security."
-repository               : "SicongCao/sicongcao.github.io"
+title                    : "Lili Bo (薄莉莉)"
+description              : "Software Security, Fault Localization and Repair, Intelligent Software Engineering"
+repository               : "lily-yzu/lily-yzu.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -21,43 +21,43 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Sicong Cao (曹思聪)"
-  avatar           : "images/photo.png"
-  bio              : "Nanjing University of Posts and Telecommunications"
-  location         : "Nanjing, China"
-  employer         :
-  pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=c-vPF2gAAAAJ"
-  email            : "sicongcao1996@gmail.com"
+  name             : "Lili Bo (薄莉莉)"
+  avatar           : "https://xxgcxy.yzu.edu.cn/__local/0/55/89/9144E1055BBD4972263A2311931_C30F1586_C2E0.png"
+  bio              : "Yangzhou University"
+  location         : "Yangzhou, China"
+  employer         : "School of Information Engineering (Artificial Intelligence College), Yangzhou University"
+  pubmed           :
+  googlescholar    :
+  email            : "lilibo@yzu.edu.cn"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              :
+  uri              : "https://teacher.yzu.edu.cn/BLL/en/index.htm"
   bitbucket        :
   codepen          :
   dribbble         :
   flickr           :
   facebook         :
   foursquare       :
-  github           : "SicongCao"
+  github           : "lily-yzu"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         : # e.g., "linkedin username"
-  dblp             : "https://dblp.org/pid/294/4368.html"
-  orcid            : "https://orcid.org/0000-0003-3688-4437"
+  dblp             : "https://dblp.org/pid/227/9617.html"
+  orcid            : "https://orcid.org/0000-0002-7267-4923"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : 
+  twitter          :
   vine             :
   weibo            :
   xing             :
   youtube          :
   wikipedia        :
-  cv               : "/CV/Chinese.pdf"
+  cv               :
 
 
 # Reading Files
