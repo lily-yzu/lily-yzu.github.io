@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Lili Bo (薄莉莉)"
-description              : "Software Security, Fault Localization and Repair, Intelligent Software Engineering"
+description              : "Software Security, Bug Localization and Repair, Intelligent Software Engineering"
 repository               : "lily-yzu/lily-yzu.github.io"
 google_scholar_stats_use_cdn : true
 
