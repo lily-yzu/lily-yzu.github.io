@@ -25,7 +25,7 @@ author:
   avatar           : "https://xxgcxy.yzu.edu.cn/__local/0/55/89/9144E1055BBD4972263A2311931_C30F1586_C2E0.png"
   bio              : "Yangzhou University"
   location         : "Yangzhou, China"
-  employer         : "School of Information Engineering (Artificial Intelligence College), Yangzhou University"
+  employer         :
   pubmed           :
   googlescholar    :
   email            : "lilibo@yzu.edu.cn"
@@ -162,3 +162,4 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
