@@ -19,12 +19,7 @@ redirect_from:
 I am currently an associate professor at the School of Information and Artificial Intelligence, Yangzhou University. I am also a member of the Software and Security Research Group ([RISS](https://riss.yzu.edu.cn/)). I got my Ph.D degree in June 2019 from the School of Computer Science and Technology, China University of Mining and Technology, China. I was very fortunate to work under the supervision of Prof. Shujuan Jiang. From June 2023 to May 2024, I was a visiting student of Prof. [David Lo](http://www.mysmu.edu/faculty/davidlo/) at Singapore Management University. I am open to collaboration and communication. If you want to share awesome ideas, feel free to contact me.
 
 # 📚 Research Interest
-My research lies in software engineering and software security. I have published over 20 papers at international conferences and journals such as ICSE, S&P, ASE, QRS, SANER, ESE, JSS, IST, JSEP, and Frontiers of Computer Science. Currently, I focus on the following topics:
-- Software Vulnerability Analysis and Diagnosis: vulnerability localization, classification, assessment, and repair
-- Software Fault Localization and Repair: template-based repair, concurrency bug and deadlock fixing
-- Intelligent Software Engineering: large language models for bug report quality assessment and automated program repair
-- Code Knowledge Graphs and Software Data Analysis
-
+My research lies in Software Security, Software Testing, and CodeLLM Security. I have published over 30 papers at international conferences and journals such as ICSE, S&P, ASE, SANER, TOSEM, TSE, ESE, JSS, IST, and FCS.
 # 🔥 News
 - <span style="color:#B00C00">[*2026*]</span> &nbsp;🎉 Several papers published in **JSS**, **Automated Software Engineering**, **Empirical Software Engineering**, and **International Journal of Software Engineering and Knowledge Engineering**!
 - <span style="color:#B00C00">[*2024*]</span> &nbsp;🎉 Our paper **ChatBR** was published at **ASE 2024**!
