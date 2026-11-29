@@ -16,7 +16,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an associate professor and supervisor of master's students at the School of Information Engineering (Artificial Intelligence College), [Yangzhou University](https://www.yzu.edu.cn/), where I have been on the faculty since 2019. I received my Ph.D. in Computer Software and Theory from the China University of Mining and Technology in 2019, completed my postdoctoral training in Software Engineering at Yangzhou University in 2022, and was a visiting scholar at Singapore Management University in 2023. I am a member of the China Computer Federation (CCF) and currently serve as the secretary of the fifth Party branch of the college. My research focuses on software vulnerability analysis and diagnosis, software fault localization and repair, intelligent software engineering, and code knowledge graphs. I am also a member of the Software and Security Research Group ([RISS](http://riss.yzu.edu.cn/)). Students interested in software engineering and security are welcome to join us.
+I am currently an associate professor at the School of Information and Artificial Intelligence, Yangzhou University. I am honor to work in the research team lead by Prof. Bin Li and Prof. Xiaobing Sun. I got my Ph.D degree in June 2019 from the School of Computer Science and Technology, China University of Mining and Technology, China. I was very fortunate to work under the supervision of Prof. Shujuan Jiang. From June 2023 to May 2024, I was a visiting student of Prof. David Lo at Singapore Management University. I am open to collaboration and communication. If you want to share awesome ideas, feel free to contact me.
 
 # 📚 Research Interest
 My research lies in software engineering and software security. I have published over 20 papers at international conferences and journals such as ICSE, S&P, ASE, QRS, SANER, ESE, JSS, IST, JSEP, and Frontiers of Computer Science. Currently, I focus on the following topics:
@@ -106,3 +106,4 @@ My research lies in software engineering and software security. I have published
 - Email: lilibo@yzu.edu.cn
 - Office: N505, Xuexing Building, Yangzijin Campus, Yangzhou University
 - Faculty profile: [https://teacher.yzu.edu.cn/BLL/en/index.htm](https://teacher.yzu.edu.cn/BLL/en/index.htm)
+
