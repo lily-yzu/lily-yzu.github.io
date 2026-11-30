@@ -144,7 +144,7 @@ My research lies in Software Security, Software Testing, and CodeLLM Security. I
 
 
 # 📖 Educations
-- *2023.06 - Present*, Visiting Scholar, Singapore Management University, Singapore.
+- *2023.06 - 2024.05*, Visiting Scholar, Singapore Management University, Singapore.
 - *2020.10 - 2022.10*, Postdoctoral Researcher, School of Software, Yangzhou University, Yangzhou.
 - *2015.09 - 2019.06*, Ph.D in Computer Software and Theory, China University of Mining and Technology, Xuzhou.
 - *2013.09 - 2015.06*, M.Eng in Computer Technology, Qufu Normal University, Qufu.
