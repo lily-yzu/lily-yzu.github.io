@@ -141,9 +141,6 @@ My research lies in Software Security, Software Testing, and CodeLLM Security. I
 - <span style="color:#B00C00">Yangzhou University "Qinglan Project" (青蓝工程)</span> young teacher training program
 - Second Prize, CCF ChinaSoft Teaching Case Competition
 - Second Prize, CCF ChinaSoft Prototype Research Tool Competition
-- Supervised students won 2 provincial second prizes in the Innovation and Entrepreneurship Training Program
-- Supervised students won 2 national third prizes in the "China Software Cup"
-- Supervised students won 1 national third prize in the National Undergraduate Mathematical Contest in Modeling
 
 
 # 📖 Educations
