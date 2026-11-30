@@ -22,6 +22,7 @@ I am currently an associate professor at the School of Information and Artificia
 My research lies in Software Security, Software Testing, and CodeLLM Security. I have published over 30 papers at international conferences and journals such as ICSE, S&P, ASE, SANER, TOSEM, TSE, ESE, JSS, IST, and FCS.
 # 🔥 News
 - <span style="color:#B00C00">[*2026*]</span> &nbsp;🎉 Several papers published in **JSS**, **Automated Software Engineering**, and **Empirical Software Engineering**!
+- <span style="color:#B00C00">[*2026*]</span> &nbsp;Our paper won the ACM SIGSOFT Distinguish Paper Award🏆 from ICSE 2026!
 - <span style="color:#B00C00">[*2024*]</span> &nbsp;🎉 Our paper **ChatBR** was published at **ASE 2024**!
 - <span style="color:#B00C00">[*2023*]</span> &nbsp;🎉 Our paper **TemLock** was published at **SANER 2023**!
 
