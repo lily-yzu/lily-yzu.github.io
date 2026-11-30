@@ -47,6 +47,19 @@ My research lies in Software Security, Software Testing, and CodeLLM Security. I
   Sicong Cao, Xiaobing Sun, <span style="color:blue">Lili Bo</span>, Rongxin Wu, Bin Li, and Chuanqi Tao.  
   In *Proceedings of the 44th IEEE/ACM International Conference on Software Engineering (ICSE)*, 2022. (<span style="color:#B00C00">CCF-A</span>)
 
+- `QRS'22` **A Comprehensive Analysis of NVD Concurrency Vulnerabilities**. <a class="media" href="" target="_blank"></a>   
+  <span style="color:blue">Lili Bo</span>, Xing Meng, Xiaobing Sun, Jingli Xia, and Xiaoxue Wu  
+  In *Proceedings of the 29th IEEE International Conference on Software Quality, Reliability and Security (QRS)*, 2022, 9-18.  
+- `ESEC/FSE'22` **KVS: A Tool for Knowledge-Driven Vulnerability Searching**. <a class="media" href="" target="_blank"></a>   
+  Xingqi Cheng, Xiaobing Sun, <span style="color:blue">Lili Bo</span>, and Ying Wei  
+  In *Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)*, 2022, 1731-1735.  
+- `ICSE'23` **Improving Java Deserialization Gadget Chain Mining via Overriding-Guided Object Generation**. <a class="media" href="" target="_blank"></a>   
+  Sicong Cao, Xiaobing Sun, Xiaoxue Wu, <span style="color:blue">Lili Bo</span>, Bin Li, Rongxin Wu, Wei Liu, Biao He, Yu Ouyang, and Jiajia Li  
+  In *Proceedings of the 45th IEEE/ACM International Conference on Software Engineering (ICSE)*, 2023. (<span style="color:#B00C00">CCF-A</span>)  
+- `S&P'23` **ODDFuzz: Discovering Java Deserialization Vulnerabilities via Structure-Aware Directed Greybox Fuzzing**. <a class="media" href="" target="_blank"></a>   
+  Sicong Cao, Biao He, Xiaobing Sun, Yu Ouyang, Chao Zhang, Xiaoxue Wu, Ting Su, <span style="color:blue">Lili Bo</span>, Bin Li, Chuanlei Ma, Jiajia Li, and Tao Wei  
+  In *Proceedings of the 44th IEEE Symposium on Security and Privacy (S&P)*, 2023. (<span style="color:#B00C00">CCF-A</span>)  
+
 ## Journal
 - `JSS'27` **Defending against Black-Box Adversarial Identifier-Renaming Attacks on Pre-Trained Code Models**. <a class="media" href="" target="_blank"></a>   
   <span style="color:blue">Lili Bo</span>, Jingying Li, Yufei Hu, Xiangyue Liu, Ying Wei, Xiaobing Sun, and Xiaolin Ju.  
@@ -63,9 +76,67 @@ My research lies in Software Security, Software Testing, and CodeLLM Security. I
 - `Frontiers of Computer Science'23` **VulLoc: Vulnerability Localization Based on Inducing Commits and Fixing Commits**. <a class="media" href="" target="_blank"></a>   
   <span style="color:blue">Lili Bo</span>, Yue Li, Xiaobing Sun, Xiaoxue Wu, and Bin Li.  
   In *Frontiers of Computer Science*, 17(3), 2023.  
-- `电子学报'22` **文件信息增强的方法级软件缺陷定位**. <a class="media" href="" target="_blank"></a>   
+- `电子学报'23` **文件信息增强的方法级软件缺陷定位**. <a class="media" href="" target="_blank"></a>   
   <span style="color:blue">薄莉莉</span>, 孙小兵, 李斌, 朱程.  
-  In *电子学报*, 2022. (<span style="color:#B00C00">中文 CCF-A</span>)  
+  In *电子学报*, 51(03): 613-621, 2023. (<span style="color:#B00C00">中文 CCF-A</span>)  
+
+- `CSUR'26` **A Systematic Literature Review on Explainability for ML/DL-based Software Engineering**. <a class="media" href="" target="_blank"></a>   
+  Sicong Cao, Xiaobing Sun, Ratnadira Widyasari, David Lo, Xiaoxue Wu, <span style="color:blue">Lili Bo</span>, Jiale Zhang, Bin Li, Wei Liu, Di Wu, and Yixin Chen  
+  In *ACM Computing Surveys*, 58(4): 95:1-95:34, 2026.  
+- `JSEP'25` **Evaluating the Test Adequacy of Benchmarks for LLMs on Code Generation**. <a class="media" href="" target="_blank"></a>   
+  Xiangyue Liu, Xiaobing Sun, <span style="color:blue">Lili Bo</span>, Yufei Hu, Xinwei Liu, and Zhenlei Ye  
+  In *Journal of Software: Evolution and Process*, 37(7), 2025.  
+- `TDSC'25` **HgtJIT: Just-in-Time Vulnerability Detection Based on Heterogeneous Graph Transformer**. <a class="media" href="" target="_blank"></a>   
+  Xiaobing Sun, Mingxuan Zhou, Sicong Cao, Xiaoxue Wu, <span style="color:blue">Lili Bo</span>, Di Wu, Bin Li, and Yang Xiang  
+  In *IEEE Transactions on Dependable and Secure Computing*, 22(6): 6522-6538, 2025.  
+- `TSC'25` **KG4VA: Constructing Vulnerability Knowledge Graph for Software Vulnerability Assessment**. <a class="media" href="" target="_blank"></a>   
+  Zhenlei Ye, Xiaobing Sun, <span style="color:blue">Lili Bo</span>, Sicong Cao, Xiaoxue Ren, Lianyong Qi, and Jiale Zhang  
+  In *IEEE Transactions on Services Computing*, 18(6): 3932-3945, 2025.  
+- `TSE'25` **Misactivation-Aware Stealthy Backdoor Attacks on Neural Code Understanding Models**. <a class="media" href="" target="_blank"></a>   
+  Xiaobing Sun, Yiran Xiao, <span style="color:blue">Lili Bo</span>, Weisong Sun, Xiangyue Liu, Bin Li, and Jiale Zhang  
+  In *IEEE Transactions on Software Engineering*, 51(12): 3395-3415, 2025. (<span style="color:#B00C00">CCF-A</span>)  
+- `ASEJ'26` **PIONEER: Improving the Robustness of Student Models when Compressing Pre-Trained Models of Code**. <a class="media" href="" target="_blank"></a>   
+  Xiangyue Liu, Xinwei Liu, <span style="color:blue">Lili Bo</span>, Xiaoxue Wu, Yun Yang, Xiaobing Sun, and Feng Zhou  
+  In *Automated Software Engineering*, 33: 11, 2026.  
+- `SCP'24` **TDFix: A Lightweight Tool for Fixing Deadlocks Based on Templates**. <a class="media" href="" target="_blank"></a>   
+  Wangjie Ji, <span style="color:blue">Lili Bo</span>, Yanchi Yuan, and Xiaobing Sun  
+  In *Science of Computer Programming*, 2024.  
+- `小型微型计算机系统'24` **一种并发漏洞主题建模与分析方法**. <a class="media" href="" target="_blank"></a>   
+  <span style="color:blue">薄莉莉</span>, 胡宇飞, 刘静, 等  
+  In *小型微型计算机系统*, 1-8, 2024.  
+- `TOSEM'23` **Learning to Detect Memory-Related Vulnerabilities**. <a class="media" href="" target="_blank"></a>   
+  Sicong Cao, Xiaobing Sun, <span style="color:blue">Lili Bo</span>, Rongxin Wu, Bin Li, Xiaoxue Wu, Chuanqi Tao, and Tao Zhang  
+  In *ACM Transactions on Software Engineering and Methodology*, 2023. (<span style="color:#B00C00">CCF-A</span>)  
+- `JSS'23` **Automatic Software Vulnerability Assessment by Extracting Vulnerability Elements**. <a class="media" href="" target="_blank"></a>   
+  Xiaobing Sun, Zhenlei Ye, <span style="color:blue">Lili Bo</span>, Xiaoxue Wu, Ying Wei, Tao Zhang, and Bin Li  
+  In *Journal of Systems and Software*, 2023.  
+- `EURASIP'23` **VulRep: Vulnerability Repair Based on Inducing Commits and Fixing Commits**. <a class="media" href="" target="_blank"></a>   
+  Ying Wei, <span style="color:blue">Lili Bo</span>, Xiaoxue Wu, Yue Li, Zhenlei Ye, Xiaobing Sun, and Bin Li  
+  In *EURASIP Journal on Wireless Communications and Networking*, 2023(1): 34, 2023.  
+- `ESWA'23` **Automated Software Bug Localization Enabled by Meta-heuristic-based Convolutional Neural Network and Improved Deep Neural Network**. <a class="media" href="" target="_blank"></a>   
+  Waqas Ali, <span style="color:blue">Lili Bo</span>, Xiaobing Sun, Xiaoxue Wu, Saifullah Memon, and Saima  
+  In *Expert Systems with Applications*, 232: 1-20, 2023.  
+- `IST'23` **Automated Event Extraction of CVE Descriptions**. <a class="media" href="" target="_blank"></a>   
+  Ying Wei, <span style="color:blue">Lili Bo</span>, Xiaobing Sun, Bin Li, Tao Zhang, and Chuanqi Tao  
+  In *Information and Software Technology*, 158: 107178, 2023.  
+- `小型微型计算机系统'23` **Patch-Locator：一种基于排序学习的开源软件漏洞补丁定位方法**. <a class="media" href="" target="_blank"></a>   
+  杨云帆, <span style="color:blue">薄莉莉</span>, 魏颖, 等  
+  In *小型微型计算机系统*, 1-12, 2023.  
+- `JSEP'24` **Automatic Software Vulnerability Classification by Extracting Vulnerability Triggers**. <a class="media" href="" target="_blank"></a>   
+  Xiaobing Sun, Lili Li, <span style="color:blue">Lili Bo</span>, Xiaoxue Wu, Ying Wei, and Bin Li  
+  In *Journal of Software: Evolution and Process*, 2024.  
+- `ASEJ'22` **Towards the Identification of Bug Entities and Relations in Bug Reports**. <a class="media" href="" target="_blank"></a>   
+  Bin Li, Ying Wei, Xiaobing Sun, <span style="color:blue">Lili Bo</span>, Dingshan Chen, and Chuanqi Tao  
+  In *Automated Software Engineering*, 29(1): 24, 2022.  
+- `EMSE'22` **SPVF: Security Property Assisted Vulnerability Fixing via Attention-based Models**. <a class="media" href="" target="_blank"></a>   
+  Zhou Zhou, <span style="color:blue">Lili Bo</span>, Xiaoxue Wu, Xiaobing Sun, Tao Zhang, Bin Li, Jiale Zhang, and Sicong Cao  
+  In *Empirical Software Engineering*, 27(7): 171, 2022.  
+- `IET Software'22` **An Approach of Method-Level Bug Localization**. <a class="media" href="" target="_blank"></a>   
+  Zhen Ni, <span style="color:blue">Lili Bo</span>, Bin Li, Tianhao Chen, Xiaobing Sun, and Xiaoxue Wu  
+  In *IET Software*, 16(4): 422-437, 2022.  
+- `CJE'21` **Are Similar Bugs Fixed with Similar Change Operations? An Empirical Study**. <a class="media" href="" target="_blank"></a>   
+  Bo Lili, Xuanrui Zhu, Xiaobing Sun, Zhen Ni, and Bin Li  
+  In *Chinese Journal of Electronics*, 30(1): 55-63, 2021.  
 
 
 # 🎖 Honors and Awards
