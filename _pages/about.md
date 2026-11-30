@@ -16,7 +16,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently an associate professor at the School of Information and Artificial Intelligence, Yangzhou University. I am also a member of the Software and Security Research Group ([RISS](https://riss.yzu.edu.cn/)). I got my Ph.D degree in June 2019 from the School of Computer Science and Technology, China University of Mining and Technology, China. I was very fortunate to work under the supervision of Prof. Shujuan Jiang. From June 2023 to May 2024, I was a visiting student of Prof. [David Lo](http://www.mysmu.edu/faculty/davidlo/) at Singapore Management University. I am open to collaboration and communication. If you want to share awesome ideas, feel free to contact me.
+I am currently an associate professor at the School of Information and Artificial Intelligence, Yangzhou University. I am also a member of the Software and Security Research Group ([RISS](https://riss.yzu.edu.cn/)). I got my Ph.D degree in June 2019 from the School of Computer Science and Technology, China University of Mining and Technology, China. I was very fortunate to work under the supervision of Prof. Shujuan Jiang. From June 2023 to May 2024, I was a visiting scholar of Prof. [David Lo](http://www.mysmu.edu/faculty/davidlo/) at Singapore Management University. I am open to collaboration and communication. If you want to share awesome ideas, feel free to contact me.
 
 # 📚 Research Interest
 My research lies in Software Security, Software Testing, and CodeLLM Security. I have published over 30 papers at international conferences and journals such as ICSE, S&P, ASE, SANER, TOSEM, TSE, ESE, JSS, IST, and FCS.
