@@ -21,11 +21,9 @@ I am currently an associate professor at the School of Information and Artificia
 # 📚 Research Interest
 My research lies in Software Security, Software Testing, and CodeLLM Security. I have published over 30 papers at international conferences and journals such as ICSE, S&P, ASE, SANER, TOSEM, TSE, ESE, JSS, IST, and FCS.
 # 🔥 News
-- <span style="color:#B00C00">[*2026*]</span> &nbsp;🎉 Several papers published in **JSS**, **Automated Software Engineering**, **Empirical Software Engineering**, and **International Journal of Software Engineering and Knowledge Engineering**!
+- <span style="color:#B00C00">[*2026*]</span> &nbsp;🎉 Several papers published in **JSS**, **Automated Software Engineering**, and **Empirical Software Engineering**!
 - <span style="color:#B00C00">[*2024*]</span> &nbsp;🎉 Our paper **ChatBR** was published at **ASE 2024**!
-- <span style="color:#B00C00">[*2024*]</span> &nbsp;🎉 Our paper on knowledge-enhanced LLM-based bug fixing was published at **QRS 2024**!
 - <span style="color:#B00C00">[*2023*]</span> &nbsp;🎉 Our paper **TemLock** was published at **SANER 2023**!
-- <span style="color:#B00C00">[*2022*]</span> &nbsp;🎉 Selected as a Yangzhou University "Qinglan Project" young teacher!
 
 
 # 📝 Selected Publications
