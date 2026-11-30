@@ -156,7 +156,7 @@ My research lies in Software Security, Software Testing, and CodeLLM Security. I
 - Member of the China Computer Federation (CCF)
 - PC Member, IEEE International Conference on Software Quality, Reliability and Security (QRS)
 - Session Chair, IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)
-- Reviewer for CCPE, TR, TJSC, and Journal of Electronics (电子学报)
+- Reviewer for TSE, TOSEM, TR, JSS, TJSC, and 电子学报
 
 ## Research Group
 - Member of the Software and Security Research Group (RISS), Yangzhou University: [http://riss.yzu.edu.cn/](http://riss.yzu.edu.cn/)
